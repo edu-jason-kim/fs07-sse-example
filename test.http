@@ -1,0 +1,7 @@
+POST http://localhost:4000/send-to-client
+content-type: application/json
+
+{
+  "clientId": 1755062209130,
+  "message": "Hello, World!"
+}

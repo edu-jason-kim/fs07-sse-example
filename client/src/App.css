@@ -1,0 +1,107 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  min-height: 100vh;
+}
+
+.connection-status {
+  background-color: #333;
+  padding: 15px;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+
+.controls {
+  margin: 20px 0;
+}
+
+.controls button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.controls button:disabled {
+  background-color: #666;
+  cursor: not-allowed;
+}
+
+.message-controls {
+  margin: 20px 0;
+}
+
+.message-controls > div {
+  margin: 10px 0;
+}
+
+.message-controls input {
+  padding: 10px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  color: black;
+}
+
+.message-controls button {
+  padding: 10px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.messages {
+  text-align: left;
+  margin: 20px 0;
+}
+
+.messages-container {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  padding: 15px;
+  max-height: 400px;
+  overflow-y: auto;
+  color: black;
+}
+
+.message {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 3px;
+}
+
+.message.connection {
+  background-color: #d1ecf1;
+  border-left: 4px solid #bee5eb;
+}
+
+.message.broadcast {
+  background-color: #d4edda;
+  border-left: 4px solid #c3e6cb;
+}
+
+.message.private {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffeaa7;
+}
+
+.message.time {
+  background-color: #e2e3e5;
+  border-left: 4px solid #d6d8db;
+}
+
+.message small {
+  color: #666;
+  font-size: 0.8em;
+}
